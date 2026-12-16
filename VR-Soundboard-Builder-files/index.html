@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VR Soundboard — APK Builder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1020;color:#eef2ff;font:16px system-ui,sans-serif}
+main{max-width:820px;margin:8vh auto;padding:28px}header{display:flex;align-items:center;gap:14px}
+.logo{width:54px;height:54px;border-radius:16px;background:#315af1;display:grid;place-items:center;font-size:27px}
+h1{font-size:clamp(28px,5vw,42px);margin:0}p{color:#b8c2df;line-height:1.6}
+.panel{margin-top:28px;padding:24px;border:1px solid #293452;border-radius:20px;background:#121a30}
+a.btn{display:inline-block;background:#315af1;color:white;text-decoration:none;padding:13px 19px;border-radius:12px;font-weight:700;margin:8px 8px 8px 0}
+a.secondary{background:#26324e}ol{color:#cbd5ee;line-height:1.9}code{background:#202b45;padding:3px 7px;border-radius:6px}
+.small{font-size:13px;color:#8996b8}
+</style></head>
+<body><main>
+<header><div class="logo">♫</div><div><h1>VR Soundboard</h1><div class="small">Quest 2 APK builder</div></div></header>
+<section class="panel">
+<h2>Build your APK</h2>
+<p>This repository builds the Android APK automatically with GitHub Actions.</p>
+<ol><li>Upload this whole project to a new GitHub repository.</li><li>Open the repository’s <b>Actions</b> tab and run <b>Build VR Soundboard APK</b>.</li><li>When it finishes, open the run and download <code>VR-Soundboard-debug-apk</code> under Artifacts.</li></ol>
+<a class="btn" href="https://github.com/">Open GitHub</a>
+<a class="btn secondary" href="https://github.com/${GITHUB_REPOSITORY:-}/actions">Build workflow</a>
+<p class="small">The website is a guide/status page; the APK is compiled securely by GitHub Actions.</p>
+</section>
+<section class="panel"><h2>Important microphone limitation</h2>
+<p>Quest apps cannot inject their audio into the system microphone used by other games through the normal Android app APIs. This app plays sounds through the Quest speakers or a supported external USB audio output; it does not create a virtual microphone.</p></section>
+</main></body></html>
